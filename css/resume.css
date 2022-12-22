@@ -38,7 +38,7 @@ h2 {
   font-size: 1.35rem; }
 
 .list-social-icons a {
-  color: #495057; }
+  color: #000000; }
   .list-social-icons a:hover {
     color: #a9bd38; }
   .list-social-icons a .fa-lg {
@@ -110,6 +110,6 @@ section.resume-section {
   color: #080807 !important; }
 
 a {
-  color: #BD5D38; }
+  color: #b4bd38; }
   a:hover, a:focus, a:active {
-    color: #824027; }
+    color: #b4bd38; }
