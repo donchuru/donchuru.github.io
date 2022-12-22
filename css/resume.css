@@ -70,7 +70,7 @@ h2 {
       #sideNav .navbar-brand .img-profile {
         max-width: 10rem;
         max-height: 10rem;
-        border: 0.5rem solid rgba(255, 255, 255, 0.2); }
+        border: 0.1rem solid rgba(20, 19, 19, 0.2); }
     #sideNav .navbar-collapse {
       display: flex;
       align-items: flex-start;
@@ -104,10 +104,10 @@ section.resume-section {
     padding-bottom: 3rem !important; } }
 
 .bg-primary {
-  background-color: #BD5D38 !important; }
+  background-color: #0f0f0f !important; }
 
 .text-primary {
-  color: #BD5D38 !important; }
+  color: #080807 !important; }
 
 a {
   color: #BD5D38; }
