@@ -8,7 +8,8 @@
     <meta name="description" content="">
     <meta name="author" content="">
 
-    <title>My Resume</title>
+    <title>David Onchuru Portfolio Site | Software Engineer, (Python, Java, C++, JavaScript)</title>
+    <meta name="description" content="David Onchuru is a Computer Engineer well versed in both software and hardware engineering. He is currently completing his undergraduate degree at the UofA">
 
     <!-- Bootstrap core CSS -->
     <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -49,13 +50,21 @@
             <a class="nav-link js-scroll-trigger" href="#education">Education</a>
           </li>
           <li class="nav-item">
+            <a class="nav-link js-scroll-trigger" href="#projects">Projects</a>
+          </li>
+          <li class="nav-item">
             <a class="nav-link js-scroll-trigger" href="#skills">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link js-scroll-trigger" href="#clubs">Clubs</a>
           </li>
           <li class="nav-item">
             <a class="nav-link js-scroll-trigger" href="#interests">Interests</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#clubs">Clubs</a>
+            <script button.icon(onclick="document.body.classList.contains('dark') ? document.body.classList.remove('dark') : document.body.className += ' dark'")></script>
+            <i class="fa fa-sun-o" aria-hidden="true"></i>
+            <i class="fa fa-moon-o" aria-hidden="true"></i>
           </li>
         </ul>
       </div>
@@ -68,9 +77,12 @@
           <h1 class="mb-0">David Onchuru
           </h1>
           <div class="subheading mb-5">
-            <a href="mailto:name@email.com">davidochako@gmail.com</a>
+            <a href="mailto:name@email.com" id="copyTarget">davidochako@gmail.com</a>
+              <object data="img/clipboard.svg" pointer-events: none> </object>
           </div>
-          <p class="mb-5">Third year Computer Engineering student at the University of Alberta</p>
+          <p class="mb-0">An upcoming software engieering professional with fantastic work ethic and a love for what I do.</p>
+          <p class="mb-0">Committed to building excellent products iteratively while following the core software design principles.</p>
+          <p class="mb-5">Currently in the third year of my undergraduate Computer Engineering degree at the University of Alberta and seeking Summer 2023 internships.</p>
           <ul class="list-inline list-social-icons mb-0">
             <li class="list-inline-item">
               <a href="https://www.linkedin.com/in/donchuru/" target="_blank" rel="noreferrer noopener">
@@ -100,8 +112,14 @@
             <div class="resume-content mr-auto">
               <h3 class="mb-0">IT Intern</h3>
               <div class="subheading mb-3">Bird Construction</div>
-              <p>Wrote scripts in Powershell for automation phone systems migration</p>
-              <p>Facilitated internal Evergreen project to refresh hardware fleet for our users</p>
+              <p> Designed, built, tested and deployed tools (written in Powershell) for process automation to migrate phone systems for 
+                our users saving the company at least 50 hours</p>
+              <p>Wrote Python scripts for automation of internal Evergreen project to refresh our hardware fleet increasing productivity 
+                and user satisfaction by 100%</p>
+              <p>Integrated APIs to fetch and transmit data for dashboard presentations improving readability for our users and cutting 
+                down time for manual work</p>
+              <p>Uploading and updating documentation of common technical issues and their solutions to company knowledgebase for 
+                future reference reducing work redundancy and saving company time</p>
             </div>
             <div class="resume-date text-md-right">
               <span class="text-primary">May 2022 - August 2022</span>
@@ -119,7 +137,7 @@
           <div class="resume-item d-flex flex-column flex-md-row mb-5">
             <div class="resume-content mr-auto">
               <h3 class="mb-0">University of Alberta</h3>
-              <div class="subheading mb-3">Bachelor of Science</div>
+              <div class="subheading mb-3">Bachelor of Applied Science</div>
               <div>Computer Engineering</div>
             </div>
             <div class="resume-date text-md-right">
@@ -130,6 +148,24 @@
         </div>
       </section>
 
+      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="projects">
+        <div class="my-auto">
+          <h2 class="mb-5">PROJECTS</h2>
+          <ul class="fa-ul mb-0">
+            <h3>Navigation System(C++)</h3> 
+              <p>Built and tested a navigation system that uses Dijkstra's algorithm to find the shortest path between two locations</p>
+              <p>The system can be viewed as a client/server GUI application that communicates via an IPC method</p>
+            <h3>Machine Learning Classifier(Python)</h3>
+              <p>Wrote a machine learning tool that identifies, processes, classifies and validates input based on word frequency and target 
+                words using popular machine learning techniques such as classification and cross validation</p>
+              <p>The classifier tool is similar to instances used in home assistant devices that detect emergency prompts in speech</p>
+            <h3>Access Control Circuit(VHDL, FPGA Board)</h3>
+              <p>Implemented a combinational logic circuit for an access control device in VHDL and successfully tested it on the Xilinx Zybo Z7 FPGA Board</p>
+            <h3>Power Supply and Amplifier circuit(Hardware Project)</h3>
+              <p></p>
+        </div>
+      </section>
+
       <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="skills">
         <div class="my-auto">
           <h2 class="mb-5">Skills</h2>
@@ -137,31 +173,22 @@
           <div class="subheading mb-3">Programming Languages &amp; Tools</div>
           <ul class="list-inline list-icons">
             <li class="list-inline-item">
+              <i class="devicons devicons-python"></i>
+            </li>
+            <li class="list-inline-item">
+              <i class="devicons devicons-java"></i>
+            </li>
+            <li class="list-inline-item">
+              <i class="devicons devicons-javascript"></i>
+            </li>
+            <li class="list-inline-item">
               <i class="devicons devicons-html5"></i>
             </li>
             <li class="list-inline-item">
               <i class="devicons devicons-css3"></i>
             </li>
             <li class="list-inline-item">
-              <i class="devicons devicons-javascript"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="devicons devicons-jquery"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="devicons devicons-sass"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="devicons devicons-less"></i>
-            </li>
-            <li class="list-inline-item">
               <i class="devicons devicons-bootstrap"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="devicons devicons-wordpress"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="devicons devicons-grunt"></i>
             </li>
             <li class="list-inline-item">
               <i class="devicons devicons-gulp"></i>
@@ -171,29 +198,18 @@
             </li>
           </ul>
 
-          <div class="subheading mb-3">Workflow</div>
-          <ul class="fa-ul mb-0">
+          <ul >
             <li>
-              <i class="fa-li fa fa-check"></i>
-              Mobile-First, Responsive Design</li>
+              <i class="fa fa-code"></i> C, C++</li>
             <li>
-              <i class="fa-li fa fa-check"></i>
-              Cross Browser Testing &amp; Debugging</li>
+              <i class="fa fa-code"></i> VHSIC Hardware Description Language(VHDL)</li>
             <li>
-              <i class="fa-li fa fa-check"></i>
-              Cross Functional Teams</li>
+              <i class="fa fa-code"></i> x86 Assembly</li>
             <li>
-              <i class="fa-li fa fa-check"></i>
-              Agile Development &amp; Scrum</li>
+              <i class="fa fa-code"></i> Matlab</li>
+            <li>
+              <i class="fa fa-code"></i> Powershell</li>
           </ul>
-        </div>
-      </section>
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="interests">
-        <div class="my-auto">
-          <h2 class="mb-5">Interests</h2>
-          <p>Apart from being a web developer, I enjoy most of my time being outdoors. In the winter, I am an avid skiier and novice ice climber. During the warmer months here in Colorado, I enjoy mountain biking, free climbing, and kayaking.</p>
-          <p class="mb-0">When forced indoors, I follow a number of sci-fi and fantasy genre movies and television shows, I am an aspiring chef, and I spend a large amount of my free time exploring the latest technolgy advancements in the front-end web development world.</p>
         </div>
       </section>
 
@@ -201,7 +217,22 @@
         <div class="my-auto">
           <h2 class="mb-5">Club Involvements</h2>
           <ul class="fa-ul mb-0">
-            <p>Autonomous Robotic Vehicle club</p> 
+            <h3>Autonomous Robotic Vehicle club</h3> 
+              <p>Building, testing and simulating programs written in C++ and Python(with ROS framework) that control autonomous diving annavigation of robot through obstacles underwater to compete in annual RoboSub competition</p>
+            <h3>Computer Engineering club</h3>
+            <h3>Ada's Team</h3>
+        </div>
+      </section>
+
+      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="interests">
+        <div class="my-auto">
+          <h2 class="mb-5">Interests</h2>
+          <p>Outside the classroom, you will most probably find me at the gym getting swole or at the nearest football pitch training</p>
+          <p>You can also find me at the local library reading and volunteering</p>
+          <p class="mb-0">If inside the house, I am probably coding, cooking or reading</p>
+          <p class="mb-0">I'm also a huge mixed martial arts fan and a diehard Real Madrid fan</p>
+          <p class="mb-0">Slide in my <a href="https://www.linkedin.com/in/donchuru/" target="_blank" rel="noreferrer noopener">
+            LinkedIn DMs </a>if you'd like to chat about opportunities, my interests or your favourite movies</p>
         </div>
       </section>
 

@@ -22,7 +22,7 @@ h6 {
   font-family: 'Saira Extra Condensed', serif;
   font-weight: 700;
   text-transform: uppercase;
-  color: #343a40; }
+  color: #000000; }
 
 h1 {
   font-size: 6rem;
@@ -30,6 +30,9 @@ h1 {
 
 h2 {
   font-size: 3.5rem; }
+
+h3 {
+  font-size: 2rem; }
 
 .subheading {
   text-transform: uppercase;
@@ -47,7 +50,7 @@ h2 {
 .list-icons {
   font-size: 3rem; }
   .list-icons .list-inline-item i:hover {
-    color: #BD5D38; }
+    color: #eeff00; }
 
 #sideNav .navbar-nav .nav-item .nav-link {
   font-weight: 600;
@@ -110,6 +113,11 @@ section.resume-section {
   color: #080807 !important; }
 
 a {
-  color: #b4bd38; }
+  color: #eeff00; }
   a:hover, a:focus, a:active {
-    color: #b4bd38; }
+    color: #eeff00; }
+
+ul {
+  padding: 0;
+  list-style-type: none;
+}

@@ -26,3 +26,19 @@
   });
 
 })(jQuery); // End of use strict
+
+// copy email to clipboard
+function copyText() {
+      
+  /* Select text area by id*/
+  var Text = document.getElementById("copyTarget");
+
+  /* Copy selected text into clipboard */
+  navigator.clipboard.writeText(Text.value);
+}
+
+// dark mode
+if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+  if (!document.body.classList.contains('dark'))
+      document.body.className += ' dark';
+}
