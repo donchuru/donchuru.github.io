@@ -27,14 +27,16 @@
 
 })(jQuery); // End of use strict
 
+// extra functionality
 // copy email to clipboard
 function copyText() {
-      
-  /* Select text area by id*/
-  var Text = document.getElementById("copyTarget");
-
   /* Copy selected text into clipboard */
-  navigator.clipboard.writeText(Text.value);
+  if (navigator.clipboard){
+    navigator.clipboard.writeText("davidochako@gmail.com");
+  }
+  else{
+    alert("Cannot copy to clipboard");
+  }
 }
 
 // dark mode

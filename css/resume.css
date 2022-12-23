@@ -43,14 +43,14 @@ h3 {
 .list-social-icons a {
   color: #000000; }
   .list-social-icons a:hover {
-    color: #a9bd38; }
+    color: #0099ff; }
   .list-social-icons a .fa-lg {
     font-size: 1.75rem; }
 
 .list-icons {
   font-size: 3rem; }
   .list-icons .list-inline-item i:hover {
-    color: #eeff00; }
+    color: #0099ff; }
 
 #sideNav .navbar-nav .nav-item .nav-link {
   font-weight: 600;
@@ -73,7 +73,7 @@ h3 {
       #sideNav .navbar-brand .img-profile {
         max-width: 10rem;
         max-height: 10rem;
-        border: 0.5rem solid rgba(20, 19, 19, 0.2); }
+        border: 0.2rem solid rgba(20, 19, 19, 0.2); }
     #sideNav .navbar-collapse {
       display: flex;
       align-items: flex-start;
@@ -113,11 +113,36 @@ section.resume-section {
   color: #080807 !important; }
 
 a {
-  color: #eeff00; }
+  color: #0099ff; }
   a:hover, a:focus, a:active {
-    color: #eeff00; }
+    color: #f700ff;
+}
+
+a.svg {
+  position: relative;
+  display: inline-block; 
+}
+
+a.svg:after {
+  content: ""; 
+  position: absolute;
+  top: 0; 
+  right: 0; 
+  bottom: 0; 
+  left: 0;
+}
+
+object{
+  width: 100%;
+}
 
 ul {
   padding: 0;
   list-style-type: none;
+}
+
+button{
+  border: 0px;
+  padding:0%;
+  background: transparent;
 }
