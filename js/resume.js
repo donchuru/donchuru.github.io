@@ -33,14 +33,22 @@ function copyText() {
   /* Copy selected text into clipboard */
   if (navigator.clipboard){
     navigator.clipboard.writeText("davidochako@gmail.com");
+    showNotification();
   }
   else{
     alert("Cannot copy to clipboard");
   }
+  
 }
 
-// dark mode
-if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-  if (!document.body.classList.contains('dark'))
-      document.body.className += ' dark';
+// short notification when copy button is pressed
+function showNotification(){
+  var notif = document.querySelector('.copy-text p.notification-message');
+
+  notif.classList.add('notify');
+  setTimeout(function(){
+    notif.classList.remove('notify');
+  },1000);
 }
+
+// TODO: Dark mode

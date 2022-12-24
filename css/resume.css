@@ -73,7 +73,7 @@ h3 {
       #sideNav .navbar-brand .img-profile {
         max-width: 10rem;
         max-height: 10rem;
-        border: 0.2rem solid rgba(20, 19, 19, 0.2); }
+        border: 0.1rem solid rgba(20, 19, 19, 0.2); }
     #sideNav .navbar-collapse {
       display: flex;
       align-items: flex-start;
@@ -141,8 +141,41 @@ ul {
   list-style-type: none;
 }
 
-button{
+button:focus{
+  outline:none;
+}
+
+.copy-text button:hover{
+  transform: translateY(-2px);
+}
+
+.copy-text{
+  align-items: center;
+}
+
+.copy-text button{
   border: 0px;
   padding:0%;
   background: transparent;
+  cursor: pointer;
+}
+
+.notification-message {
+  margin: auto 1rem;
+  padding: .5rem 1rem;
+  background: black;
+  color: white;
+  border-radius: .25rem;
+  position: absolute;
+  
+  display: none;
+}
+
+.notification-message.notify {
+  display: block;
+}
+
+.copy-text.active button:before,
+.copy-text.active button:after{
+  display:block;
 }
