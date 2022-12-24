@@ -10,9 +10,9 @@ Hi! This is the source code for my portfolio resume
 
 ## How I made it
 
-The site is made in HTML5, CSS, vanilla JavaScript and Bootstrap 4 as a front-end framework \
-The theme used here was courtesy of the team over at start Start Bootstrap
+The site is made in HTML5, CSS, vanilla JavaScript and uses Bootstrap 4 as a front-end framework \
+The Bootstrap theme used here was courtesy of the team over at Start Bootstrap
 
 ## Copyright and License
 
-Copyright 2013-2017 Blackrock Digital LLC. Code released under the [MIT](https://github.com/BlackrockDigital/startbootstrap-resume/blob/gh-pages/LICENSE) license.
+Copyright 2013- Blackrock Digital LLC. Code released under the [MIT](https://github.com/BlackrockDigital/startbootstrap-resume/blob/gh-pages/LICENSE) license.
