@@ -10,7 +10,7 @@ Hi! This is the source code for my portfolio resume
 
 ## How I made it
 
-The site is made in HTML5, CSS, vanilla JavaScript and Bootstrap 4 as a front-end framework
+The site is made in HTML5, CSS, vanilla JavaScript and Bootstrap 4 as a front-end framework \
 The theme used here was courtesy of Start Bootstrap
 
 ## Copyright and License
