@@ -168,8 +168,8 @@ button:focus{
   font-size: smaller;
   margin: auto 0.5rem;
   padding: .2rem 0.5rem;
-  background: rgb(131, 131, 131);
-  color: white;
+  background: #31acff;
+  color: black;
   border-radius: .25rem;
   position: absolute;
   display: none;

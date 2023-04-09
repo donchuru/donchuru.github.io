@@ -48,7 +48,7 @@ function showNotification(){
   notif.classList.add('notify');
   setTimeout(function(){
     notif.classList.remove('notify');
-  },1000);
+  },1500);
 }
 
 // TODO: Dark mode
