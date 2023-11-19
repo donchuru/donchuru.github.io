@@ -21,7 +21,7 @@ body.light-mode {
 
 body.dark-mode {
   background-color: #222831;
-  color: #ffffff;
+  color: rgb(235, 235, 235);
 }
 
 body {
@@ -61,7 +61,7 @@ h3.dark-mode,
 h4.dark-mode,
 h5.dark-mode,
 h6.dark-mode {
-  color: #868e96;
+  color: #b4b4b4;
 }
 
 h1 {
@@ -82,8 +82,9 @@ h4{
   text-transform: uppercase;
   font-weight: 500;
   font-family: 'Saira Extra Condensed', serif;
-  font-size: 1.35rem; }
-
+  font-size: 1.35rem;
+  color: #868e96;
+}
 
 /* Navbar and navbar items */
 .light-mode .navbar-dark {
@@ -132,7 +133,8 @@ h4{
         #sideNav .navbar-collapse .navbar-nav .nav-item {
           display: block; }
           #sideNav .navbar-collapse .navbar-nav .nav-item .nav-link {
-            display: block; } }
+            display: block; } 
+}
 
 
 /* Social media icons */
@@ -141,19 +143,27 @@ h4{
   .list-social-icons a:hover {
     color: #0099ff; }
   .list-social-icons a .fa-lg {
-    font-size: 1.75rem; }
+    font-size: 1.75rem; 
+}
+
+
+/* Lists */
+ul {
+  padding: 0;
+  list-style-type: none;
+}
 
 
 /* List icons */
 .list-icons {
   font-size: 3rem; }
   .list-icons .list-inline-item i:hover {
-    color: #0099ff; }
+    color: #0099ff; 
+}
 
 
 /* Resume section */
 section.resume-section {
-  border-bottom: 1px solid #dee2e6;
   padding-top: 5rem !important;
   padding-bottom: 5rem !important; }
   section.resume-section .resume-item .resume-date {
@@ -168,14 +178,20 @@ section.resume-section {
 @media (min-width: 992px) {
   section.resume-section {
     padding-top: 3rem !important;
-    padding-bottom: 3rem !important; } }
-
+    padding-bottom: 3rem !important; } 
+}
 
 .bg-primary {
-  background-color: #0f0f0f !important; }
+  background-color: #0f0f0f !important; 
+}
 
 .text-primary {
-  color: #080807 !important; }
+  color: #080807 !important; 
+}
+
+.dark-mode .text-primary {
+  color: white !important; 
+}
 
 
 /* Links */
@@ -200,24 +216,25 @@ a.svg:after {
 }
 
 
-
 object{
   width: 100%;
 }
 
 
-
-ul {
-  padding: 0;
-  list-style-type: none;
-}
-
+/* Buttons */
 button:focus{
   outline:none;
 }
 
+/* Copy text button, "Copied" notification */
+.light-mode .copy-icon{
+  color: black;
+}
 
-/* Copy text button */
+.light-mode .copy-icon{
+  color: white;
+}
+
 .copy-text button:hover{
   transform: translateY(-0.5px);
 }
@@ -253,11 +270,21 @@ button:focus{
   display:block;
 }
 
+
+/* Footer and copyright */
+
 footer {
   position: relative;
   height: 100px;
   width: 100%;
+}
+
+.light-mode footer {
   background-color: white;
+}
+
+.dark-mode footer {
+  background-color: #222831;
 }
 
 p.copyright {
