@@ -222,8 +222,18 @@ object{
 
 
 /* Buttons */
-button:focus{
-  outline:none;
+.btn-primary-outline{
+  background-color: transparent;
+}
+
+.fa-sun-o{
+  color: grey;
+  font-size: 24px;
+}
+
+.fa-moon-o{
+  color: grey;
+  font-size: 24px;
 }
 
 /* Copy text button, "Copied" notification */
@@ -231,7 +241,7 @@ button:focus{
   color: black;
 }
 
-.light-mode .copy-icon{
+.dark-mode .copy-icon{
   color: white;
 }
 
