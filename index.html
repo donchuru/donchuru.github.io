@@ -68,11 +68,12 @@
 
           <li class="nav-item d-flex align-items-center">
             <span class="d-flex align-items-center">
-              <i class="fa fa-sun-o me-2" aria-hidden="true"></i>
-              <div class="form-check form-switch">
-                <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
-              </div>
-              <i class="fa fa-moon-o" aria-hidden="true"></i>
+
+              <!-- light mode dark mode toggle -->
+              <button class="btn btn-light mode-toggle" onclick="toggleMode()">
+                <i class="fa fa-sun"></i>
+              </button>
+
             </span>
           </li>
 
@@ -375,8 +376,17 @@
       // Function to toggle between light and dark mode
       function toggleMode() {
         var element = document.body;
-        element.classList.toggle("light-mode");
         element.classList.toggle("dark-mode");
+
+        // Change the icon based on the current mode
+        var icon = document.querySelector('.mode-toggle i');
+        if (element.classList.contains("dark-mode")) {
+          icon.classList.remove("fa-sun");
+          icon.classList.add("fa-moon");
+        } else {
+          icon.classList.remove("fa-moon");
+          icon.classList.add("fa-sun");
+        }
       }
 
       // Add an event listener to the switch
