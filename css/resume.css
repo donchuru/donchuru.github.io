@@ -250,12 +250,20 @@ object{
 }
 
 .copy-text{
+  display: flex;
   align-items: center;
 }
 
+.copy-text p {
+  margin: 0;
+}
+
 .copy-text button{
+  margin-left: 10 px;
+  display: flex;
+  align-items: center;
   border: 0px;
-  padding:0%;
+  padding: 5px 10px;
   background: transparent;
   cursor: pointer;
 }
@@ -265,7 +273,7 @@ object{
   margin: auto 0.5rem;
   padding: .2rem 0.5rem;
   background: #31acff;
-  color: black;
+  color: white;
   border-radius: .25rem;
   position: absolute;
   display: none;
