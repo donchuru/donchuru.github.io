@@ -1,441 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
-
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="">
-    <meta name="author" content="">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>David Onchuru</title>
+    <meta name="description" content="Software Engineer based in Canada" />
 
-    <title>David Onchuru | Software Engineer(Go, C++, Java, Python)</title>
-    <meta name="description" content="Programmer based in Canada. Computer Engineering graduate from University of Alberta">
+    <!-- Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
 
-    <!-- Bootstrap core CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- Favicon -->
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="img/favicon_io/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="img/favicon_io/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="img/favicon_io/favicon-16x16.png"
+    />
 
-    <!-- Custom fonts for this template -->
-    <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i" rel="stylesheet">
-    <link href="vendor/font-awesome/css/font-awesome.min.css" rel="stylesheet">
-    <link href="vendor/devicons/css/devicons.min.css" rel="stylesheet">
-    <link href="vendor/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
-
-    <!-- Custom styles for this template -->
-    <link href="css/resume.css" rel="stylesheet">
-
-    <link rel="apple-touch-icon" sizes="180x180" href="img/favicon_io/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon_io/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon_io/favicon-16x16.png">
-    <link rel="manifest" href="img/favicon_io/site.webmanifest">
-
-  </head>
-
-  <body id="page-top light-mode">
-
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top" id="sideNav">
-      <a class="navbar-brand js-scroll-trigger" href="#page-top">
-        <span class="d-block d-lg-none">David Onchuru</span>
-        <span class="d-none d-lg-block">
-          <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="img/profilepic.JPG">
-        </span>
-      </a>
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <ul class="navbar-nav d-flex justify-content-between align-items-center w-100">
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#about">About</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#experience">Experience</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#education">Education</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#projects">Projects</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#skills">Skills</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#clubs">Clubs</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#interests">Interests</a>
-          </li>
-
-          <li class="nav-item d-flex align-items-center">
-            <span class="d-flex align-items-center">
-
-              <!-- light mode dark mode toggle -->
-              <button class="btn btn-primary-outline shadow-none mode-toggle" onclick="toggleMode()">
-                <i class="fa fa-moon-o"></i>
-              </button>
-
-            </span>
-          </li>
-
-        </ul>
-      </div>
-    </nav>
-
-    <div class="container-fluid p-0">
-
-      <section class="resume-section p-3 p-lg-5 d-flex d-column" id="about">
-        <div class="my-auto">
-          <h1 class="mb-0">David Onchuru
-          </h1>
-          <div class="mb-5 copy-text">
-            <p>davidochako [at] gmail [dot] com </p>
-            <button onclick="copyText()">
-              <i class="fa fa-clone copy-icon"></i>
-              <p class="notification-message">Copied!</p>
-            </button>
-          </div>
-          <p class="mb-0">Software engineer with an affinity to build🛠️</p>
-          <p class="mb-0">Committed to building excellent products iteratively while following the core software design principles and writing clean, simple code.</p>
-          <p class="mb-5">I just completed my undergraduate Computer Engineering degree from the University of Alberta and I'm currently seeking a full time software engineer/developer position.</p>
-          <p></p>
-          <p>Click on the icons below to connect with me on LinkedIn and check out my projects on GitHub👇🏾</i>
-          </p>
-          <ul class="list-inline list-social-icons mb-0">
-            <li class="list-inline-item">
-              <a href="https://www.linkedin.com/in/donchuru/" target="_blank" rel="noreferrer noopener">
-                <span class="fa-stack fa-lg">
-                  <i class="fa fa-circle fa-stack-2x"></i>
-                  <i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
-                </span>
-              </a>
-            </li>
-
-            <li class="list-inline-item">
-              <a href="https://github.com/donchuru" target="_blank" rel="noreferrer noopener">
-                <span class="fa-stack fa-lg">
-                  <i class="fa fa-circle fa-stack-2x"></i>
-                  <i class="fa fa-github fa-stack-1x fa-inverse"></i>
-                </span>
-              </a>
-            </li>
-
-            <li class="list-inline-item">
-              <a href="https://gitlab.com/donchuru" target="_blank" rel="noreferrer noopener">
-                <span class="fa-stack fa-lg">
-                  <i class="fa fa-circle fa-stack-2x"></i>
-                  <i class="fa fa-gitlab fa-stack-1x fa-inverse"></i>
-                </span>
-              </a>
-            </li>
-
-            <li class="list-inline-item">
-              <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noreferrer noopener">
-                <span class="fa-stack fa-lg">
-                  <i class="fa fa-circle fa-stack-2x"></i>
-                  <i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
-                </span>
-              </a>
-            </li>
-
-          </ul>
-        </div>
-      </section>
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="experience">
-        <div class="my-auto">
-          <h2 class="mb-5">Experience</h2>
-
-          <div class="resume-item mb-5 d-flex justify-content-between">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Software Engineer</h3>
-              <div class="subheading mb-3">Biomedical Engineering Research Lab, University of Alberta</div>
-              <p> Developing a platform that detects and tracks the severity of AIS (adolescent idiopathic scoliosis) with the help of AI models </p>
-              <p> Tech stack: React, TypeScript, ThreeJS, Django, Docker, Kubernetes </p>
-            </div>
-            <div class="resume-date text-md-end">
-              <span class="text-primary">May 2024 - Present</span>
-            </div>
-          </div>
-
-            <div class="resume-item mb-5 d-flex justify-content-between">
-              <div class="resume-content mr-auto">
-                <h3 class="mb-0">CS Research Mentorship Fellow</h3>
-                <div class="subheading mb-3">Google</div>
-                <p> Participated in a research mentorship program at Google to explore research pathways in the field of Natural Language Processing. 🧠</p>
-                <p> Completed a data visualisation project <a href="https://nbviewer.org/github/donchuru/BiasedTweets/blob/main/Biased_Content_Map_Revised.ipynb" target="_blank" rel="noreferrer noopener">(link to project)</a> showing regions in the world that have a bias toward posting negative tweets using popular machine learning tools and libraries such as pandas, matplotlib, folium and Jupyter Notebooks. 🌍</p>
-              </div>
-              <div class="resume-date text-md-end">
-                <span class="text-primary">February 2023 - May 2023</span>
-              </div>
-            </div>
-
-            <div class="resume-item mb-5 d-flex justify-content-between">
-              <div class="resume-content mr-auto">
-                <h3 class="mb-0">IT Intern</h3>
-                <div class="subheading mb-3">Bird Construction</div>
-                <p>Wrote, tested, and deployed scripts written in Powershell to automate the migration of our phone systems for our users, saving the company at least 50 hours of manual data entry work. 🐚</p>
-                <p>Wrote Python scripts for automation of internal Evergreen project to refresh our hardware fleet increasing productivity and user satisfaction by 100%.</p>
-                <p>Integrated APIs to fetch and transmit data for dashboard presentations improving readability for our users and cutting down time for manual work.</p>
-                <p>Uploading and updating documentation of common technical issues and their solutions to company knowledgebase for future reference reducing work redundancy and saving company time.</p>
-                <p>Commissioning of hardware to our existing and new users improving user satisfaction by 100%.</p>  
-              </div>
-              <div class="resume-date text-md-end">
-                <span class="text-primary">May 2022 - August 2022</span>
-              </div>
-            </div>
-
-        </div>
-
-      </section>
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="education">
-        <div class="my-auto">
-          <h2 class="mb-5">Education</h2>
-
-          <div class="resume-item mb-5 d-flex justify-content-between">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">University of Alberta</h3>
-              <div class="subheading mb-3">Bachelor of Applied Science</div>
-              <div>Computer Engineering</div>
-            </div>
-            <div class="resume-date text-md-end">
-              <span class="text-primary">Graduated April 2024</span>
-            </div>
-          </div>
-          <h3 class="mb-3">Relevant coursework</h3>
-          <ul>
-            <li><i class="fa fa-book"></i> Algorithms and Data Structures, Operating Systems, File and Database Management, Parallel and Distributed Programming, Android Development, Computer Architecture and Organization</li>
-            <li><i class="fa fa-book"></i> Machine Learning, ML Ops, Computer Networks, Search and Planning in AI, Embedded Systems, Object Oriented Programming, Microprocessors, Advanced Digital Logic Design</li>
-            <li><i class="fa fa-book"></i> Discrete Mathematics, Continuous and Discrete Time Signals and Systems, Multivariable Calculus, Linear Algebra</li>
-            <li><i class="fa fa-microchip"></i> Wrote some drivers and an <a href="https://github.com/ECE-492-SnakesAndAdders/python-interpreter">interpreter</a> for a custom processor for my capstone project 🌋</li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="projects">
-        <div class="my-auto">
-          <h2 class="mb-5">PROJECTS</h2>
-          <ul class="fa-ul mb-0">
-
-            <h3><a href="https://www.capstonedepot.live/" target="_blank" rel="noreferrer noopener">Capstone Depot  (Python, Flask, PostgreSQL, Heroku, Cloudinary) </a></h3>
-              <p> Built and deployed a web application where students can post and share their completed capstone projects (usually done in their final year) and the respective posters created. 🚀</p>
-              <p> All user data for this project is stored in a <b>PostgreSQL</b> production database and is dynamically presented via the <b>Flask</b> web framework and the Jinja2 templating engine.</p>
-              <p> I implemented a robust database schema using the SQLAlchemy ORM to store and query user and project data.</p>
-              <p> The web app is hosted on Heroku cloud infrastructure and user uploaded images are stored on <b>Cloudinary; an AWS S3 alternative</b>.</p>
-              <p> I also designed and wrote a sleek responsive UI using <b>Bootstrap CSS</b> as my design framework.</p>
-              <!-- <p> The design docs for the project are linked here </p> -->
-
-            <h3><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki" target="_blank" rel="noreferrer noopener">Inventory Manager App (Java, Firebase, Gradle, JUnit, Espresso, Figma) </a></h3>
-              <p> Developed a large-scale <b>Android app</b> that tracks the user's items and details including descriptions, tags and pictures of the items while following <b>Agile</b> methodology and <b>Scrum</b> best practices for project management. 🛒</p>
-              <p> I wrote the photos feature of the app which allowed users to upload images. The images were stored in <b>Firestore</b> Cloud Storage and their URLs attached to their respective items in the Firestore database. I utilized the Glide API to fetch and render images dynamically. </p>
-              <p>  I also wrote the filter items feature of the app and wrote its respective unit tests with <b>JUnit</b>, and end-to-end tests with <b>Espresso</b>; achieving 100% code coverage.</p>
-
-            <h3><a href="https://marketplace.visualstudio.com/items?itemName=WeBuildInPublic.comment-assistant&ssr=false#overview" target="_blank" rel="noreferrer noopener">One-Click Comments VS Code Extension (JavaScript, Node.js, VS Code API, Python, GPT-3.5)</a></h3>
-              <p>Led a hackathon team to design and built a VS Code extension that writes documentation for your code with one click. 🖰</p>
-              <p>I wrote the code which utilizes the VS Code API to present menu options and fetch the file contents to feed to GPT3.5. All written in <b>JavaScript</b>. </p>
-              <p>The comments are then generated and overwrite the selected file.</p>
-              <p> The extension is hosted on <b>Azure DevOps</b>.</p>
-
-            <h3><a href="https://nbviewer.org/github/donchuru/BiasedTweets/blob/main/Biased_Content_Map_Revised.ipynb" target="_blank" rel="noreferrer noopener">Biased Tweets (Python, Jupyter Notebook)</a></h3>
-              <p>Data visualisation tutorial to display countries/regions that have a higher propensity to posting negatively-biased tweets. 🌍</p>
-              <p>The project demonstrates how to use popular ML libraries like <b>pandas, matplotlib</b> and <b>folium</b> for real-world applications and was made during my time as a CSRMP fellow.</p> 
-
-            <h3><a href="https://github.com/donchuru/SummaryTube-DNF" target="_blank" rel="noreferrer noopener">SummaryTube  (JavaScript, HTML, CSS, Python)- HackED 2023 Project</a></h3>
-              <p>Designed, built, tested and deployed a web app that displays the summary of any YouTube video when given its link. 🍿</p>
-              <p>The front-end UI was built using <b>HTML5, CSS3</b> and <b>JavaScript</b> while client-server communication was achieved by use of <b>Python</b>'s <b>Flask</b> framework.</p>
-              <p>The backend uses YouTube's transcript API to fetch the video's transcript and OpenAI's pretrained GPT3 model API to do summarization.</p>
-
-            <h3>Navigation System  (C++)</h3> 
-              <p>Built and tested a navigation system that uses Dijkstra's algorithm to find the shortest path between two locations. 🗺️</p>
-              <p>The system can be viewed as a client/server GUI application that communicates via <b>Unix pipes</b>.</p>
-
-            <h3><a href="https://github.com/donchuru/Classifier" target="_blank" rel="noreferrer noopener">Machine Learning Classifier (Python)</a></h3>
-              <p>Wrote a machine learning tool that identifies, processes, classifies and validates input based on word frequency and target words using popular machine learning techniques such as classification and cross validation. 🤖</p>
-              <p>The classifier tool is similar to instances used in home assistant devices that detect emergency prompts in speech.</p>
-
-            <h3><a href="https://github.com/donchuru/Huffman-Compress-Decompress-tool" target="_blank" rel="noreferrer noopener">Huffman Compressor-Decompressor  (Python)</a></h3>
-              <p>Designed, wrote and tested a program used for compressing and decompressing files into .huf files using the Huffman compression algorithm. 🐁</p>
-              <p>The tool is compatible with all file types(including PDFs, JPEGs, GIF etc.)</p>
-
-            <h3>Access Control Circuit (VHDL, FPGA Board)</h3>
-              <p>Implemented a combinational logic circuit for an access control device in VHDL and successfully tested it on the Xilinx Zybo Z7 FPGA Board.</p>
-              <p>The design for this project is a rudimentary version of what is commonly used on keycard accessible doors.</p>
-
-            <h3>Power Supply and Amplifier circuit  (Hardware Project)</h3>
-              <p>Designed, built and tested a dual rail ±10V power supply and an audio-band amplifier with a mid-band voltage gain of 11V/V.</p>
-              <p>Simulation done using LT Spice software. The circuit was built using basic components like diodes, transistors and resistors, assembled on a breadboard.</p>
-
-        </div>
-      </section>
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="skills">
-        <div class="my-auto">
-          <h2 class="mb-4">Skills</h2>
-
-          <!-- <div class="subheading mb-3">Programming Languages &amp; Tools</div> -->
-            <ul class="list-inline list-icons mb-5">
-              <li class="list-inline-item">
-                <i class="devicons devicons-go"></i>
-              </li>
-              <li class="list-inline-item">
-                <i class="devicons devicons-python"></i>
-              </li>
-              <li class="list-inline-item">
-                <i class="devicons devicons-java"></i>
-              </li>
-              <li class="list-inline-item">
-                <i class="devicons devicons-sqllite"></i>
-              </li>
-              <li class="list-inline-item">
-                <i class="devicons devicons-mongodb"></i>
-              </li>
-              <li class="list-inline-item">
-                <i class="devicons devicons-aws"></i>
-              </li>
-              <li class="list-inline-item">
-                <i class="devicons devicons-javascript"></i>
-              </li>
-              <li class="list-inline-item">
-                <i class="devicons devicons-html5"></i>
-              </li>
-              <li class="list-inline-item">
-                <i class="devicons devicons-css3"></i>
-              </li>
-              <li class="list-inline-item">
-                <i class="devicons devicons-bootstrap"></i>
-              </li>
-              <li class="list-inline-item">
-                <i class="devicons devicons-gulp"></i>
-              </li>
-              <li class="list-inline-item">
-                <i class="devicons devicons-npm"></i>
-              </li>
-              <li class="list-inline-item">
-                <i class="devicons devicons-git"></i>
-              </li>
-              <li class="list-inline-item">
-                <i class="devicons devicons-terminal"></i>
-              </li>
-              <li class="list-inline-item">
-                <i class="devicons devicons-linux"></i>
-              </li>
-              <li class="list-inline-item">
-                <i class="devicons devicons-docker"></i>
-              </li>
-            </ul>
-
-          <div class="subheading mb-2">Programming Languages</div>
-
-          <ul class="mb-5">
-            <li>
-              <i class="fa fa-code"></i> Go, C, C++, Python, Java</li>
-            <li>
-              <i class="fa fa-code"></i> SQL, MongoDB, MATLAB, Bash, Powershell </li>
-            <li>
-              <i class="fa fa-code"></i> HTML, CSS, JavaScript, Flask, ReactJS, BootStrap, Gulp, npm</li>
-            <li>
-              <i class="fa fa-code"></i> VHSIC Hardware Description Language(VHDL), x86 Assembly</li>
-          </ul>
-
-          <div class="subheading mb-2">Tools</div>
-            <ul>
-              <li>
-                <i class="fa fa-code"></i> Git, Amazon Web Services(AWS), Docker</li>
-              <li>
-                <i class="fa fa-code"></i> Linux, Unix, MacOS, Windows OS, VMWare, VirtualBox</li>
-            </ul>
-        </div>
-      </section>
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="clubs">
-        <div class="my-auto">
-          <h2 class="mb-3">Club Involvements</h2>
-            <ul class="fa-ul mb-5">
-              <h3> <li><i class="fa fa-terminal"></i> Autonomous Robotic Vehicle club</h3> 
-                <p>Building, testing and simulating programs written in <b>C++</b> and <b>Python</b>(with <b>ROS</b> framework) that control autonomous diving and navigation of robot through obstacles underwater to compete in annual RoboSub competition</p>
-              <h3> <li><i class="fa fa-terminal"></i> Ada's Team</h3>
-              <p></p>
-              <h3> <li><i class="fa fa-users"></i> National Society of Black Engineers</li> </h3>
-            </ul>
-        </div>
-
-        <div class="my-auto">
-          <h2 class="mb-3 mt-3">Volunteering</h2>
-            <ul class="fa-ul mb-0">
-              <h3> <li><i class="fa fa-anchor"></i> Engineering Wellness </h3>
-                <p>Assisted in running the Engineering Wellness events like the Video Game popup events</p>
-                <p>In these events, students battled it out on Smash Bros, Mario Kart and Just Dance, momentarily escaping the clutches of the soul-sucking abyss that is Engineeering</p>
-              <h3> <li><i class="fa fa-ambulance"></i> Community First Responder </h3>
-                <p>Served as a first responder in high school and trained junior cadets in first aid</p>
-                <p>Spread awareness of the need for first aid training in communities</p>
-              <h3> <li><i class="fa fa-anchor"></i> Kenya Red Cross </h3>
-                <p>Organized events to raise funds to help people in the drought-stricken areas of Northern Kenya</p>
-        </div>
-      </section>
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="interests">
-        <div class="my-auto">
-          <h2 class="mb-5">Interests</h2>
-          <p>🏋🏾 Fitness: Bodybuilding, Soccer, Brazilian jiu-jitsu, Mixed Martial Arts, Hiking, Running 🏃🏽‍♂️</p>
-          <p class="mb-0">🏡 When I'm indoors, I'm usually probably coding, cooking or taking care of my plants 🪴</p>
-          <p>🎬 I also like reading and have probably seen more movies than anyone I know 🍿</p>
-          <p></p>
-          <p class="mb-5">Contact me via my <a href="https://www.linkedin.com/in/donchuru/" target="_blank" rel="noreferrer noopener">
-            LinkedIn DMs </a>if you'd like to chat about opportunities, interests or your favourite books and movies. </p>
-        </div>
-      </section>
-
-    </div>
-
-    <footer>
-      <p class="copyright">© 2024 David Onchuru</p>
-    </footer>
-
-
-    <script>
-      // Toggle between light and dark mode
-      function toggleMode() {
-        var element = document.body;
-        element.classList.toggle("dark-mode");
-
-        // Change the icon based on the current mode
-        var icon = document.querySelector('.mode-toggle i');
-        if (element.classList.contains("dark-mode")) {
-          icon.classList.remove("fa-moon-o");
-          icon.classList.add("fa-sun-o");
-        } else {
-          icon.classList.remove("fa-sun-o");
-          icon.classList.add("fa-moon-o");
-        }
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
       }
 
-      // Add an event listener to the switch
-      document.getElementById("flexSwitchCheckDefault").addEventListener("change", toggleMode);
-    </script>
+      body {
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, sans-serif;
+        background-color: #f9fafb;
+        min-height: 100vh;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        padding-top: 20vh;
+      }
 
+      main {
+        padding: 2.5rem;
+        width: 100%;
+        max-width: 40rem;
+      }
 
+      .greeting {
+        font-size: 1.25rem;
+        color: #374151;
+      }
 
-    <!-- Bootstrap core JavaScript -->
-    <script src="vendor/jquery/jquery.min.js"></script>
-    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+      .greeting a {
+        font-weight: 500;
+        text-decoration: underline;
+        color: inherit;
+      }
 
-    <!-- Plugin JavaScript -->
-    <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
+      .greeting a:hover {
+        color: #111827;
+      }
 
-    <!-- Custom scripts for this template -->
-    <script src="js/resume.js"></script>
+      .blurb {
+        margin-top: 1rem;
+        font-size: 1rem;
+        color: #6b7280;
+      }
+
+      .blurb a {
+        color: inherit;
+        text-decoration: underline;
+      }
+
+      .blurb a:hover {
+        color: #374151;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="intro">
+        <div class="greeting">
+          hi, i'm
+          <a href="https://www.linkedin.com/in/donchuru/" target="_blank"
+            >david</a
+          >
+        </div>
+        <div class="blurb">
+          I currently lead all product and engineering efforts at
+          <a href="https://www.backscnr.com/" target="_blank">BackSCNR</a>, a
+          biotech startup based in Alberta, Canada.
+        </div>
+        <div class="blurb">
+          I also write frequently
+          <a href="https://nandinfinitum.com" target="_blank">on my blog</a>.
+        </div>
+        <div class="blurb">
+          Here are some
+          <strong><a href="/projects">projects I've worked on</a></strong> and a
+          link to my <a href="/legacy" target="_blank">legacy website</a>.
+        </div>
+        <div class="blurb">
+          If you'd like to contact me, ping me at
+          <a href="mailto:davidochako@gmail.com"
+            >davidochako at gmail dot com</a
+          >
+          with a clear ask.
+        </div>
+      </div>
+    </main>
 
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WYHGG21KR2"></script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-WYHGG21KR2"
+    ></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-WYHGG21KR2', { 'debug_mode':true });
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-WYHGG21KR2");
     </script>
-
-
   </body>
-
 </html>
