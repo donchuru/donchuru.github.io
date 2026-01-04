@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Work | David Onchuru</title>
+    <meta name="description" content="Work highlights by David Onchuru" />
+
+    <!-- Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Favicon -->
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="../img/favicon_io/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="../img/favicon_io/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="../img/favicon_io/favicon-16x16.png"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, sans-serif;
+        background-color: #f9fafb;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+
+      main {
+        padding: 2.5rem;
+        padding-right: 1.5rem;
+        width: 100%;
+        max-width: 40rem;
+        max-height: 80vh;
+        overflow-y: auto;
+      }
+
+      /* Custom scrollbar - WebKit (Chrome, Safari, Edge) */
+      main::-webkit-scrollbar {
+        width: 6px;
+      }
+
+      main::-webkit-scrollbar-track {
+        background: transparent;
+      }
+
+      main::-webkit-scrollbar-thumb {
+        background-color: #d1d5db;
+        border-radius: 3px;
+      }
+
+      main::-webkit-scrollbar-thumb:hover {
+        background-color: #9ca3af;
+      }
+
+      /* Custom scrollbar - Firefox */
+      main {
+        scrollbar-width: thin;
+        scrollbar-color: #d1d5db transparent;
+      }
+
+      .back-link {
+        font-size: 1rem;
+        color: #6b7280;
+        text-decoration: none;
+        margin-bottom: 2rem;
+        display: inline-block;
+      }
+
+      .back-link:hover {
+        color: #374151;
+      }
+
+      h1 {
+        font-size: 1.25rem;
+        font-weight: 500;
+        color: #374151;
+        margin-bottom: 1.5rem;
+      }
+
+      .work-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+
+      .work-list li {
+        font-size: 1rem;
+        color: #4b5563;
+        line-height: 1.6;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a href="/" class="back-link">← back</a>
+      <h1>Work</h1>
+      <ul class="work-list">
+        <li>
+          Led a full cloud migration from Digital Ocean to AWS: databases moved
+          to RDS, storage to S3, containerized apps to EKS, and images to ECR
+          with zero data loss, minimal downtime, and 20% infrastructure cost
+          savings.
+        </li>
+        <li>
+          Integrated machine learning models for scoliosis severity prediction
+          (Keras, TensorFlow, Django) directly into the product, helping doctors
+          and clinicians make better-informed decisions.
+        </li>
+        <li>
+          Built native multilingual support across the entire platform using
+          i18n with TypeScript and ReactJS. This opened the door to non-English
+          markets like Brazil, Spain and Italy and more than doubled our user
+          base.
+        </li>
+        <li>
+          Unified our AI model workflow by aligning our research and production
+          pipelines, eliminating algorithm inconsistencies, and improving model
+          inference stability.
+        </li>
+        <li>
+          Ported our mobile app from Objective-C to Swift with full
+          compatibility for new 3D scanners, resulting in better performance and
+          a 50% increase in successful scans.
+        </li>
+        <li>
+          I also fix high impact bugs ad hoc, run frequent customer interviews
+          and contribute to our business and product strategy.
+        </li>
+      </ul>
+    </main>
+
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-WYHGG21KR2"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-WYHGG21KR2");
+    </script>
+  </body>
+</html>
