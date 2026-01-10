@@ -51,6 +51,24 @@
         overflow: hidden;
       }
 
+      @media (max-width: 640px) {
+        body {
+          height: auto;
+          min-height: 100vh;
+          align-items: flex-start;
+          overflow: visible;
+          display: block;
+        }
+
+        main {
+          max-height: none;
+          overflow: visible;
+          margin: 0 auto;
+          min-height: 100vh;
+          padding-right: 2.5rem;
+        }
+      }
+
       main {
         padding: 2.5rem;
         padding-right: 1.5rem;
