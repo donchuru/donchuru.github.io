@@ -14,24 +14,39 @@
       rel="stylesheet"
     />
 
-    <!-- Favicon -->
-    <link
-      rel="apple-touch-icon"
-      sizes="180x180"
-      href="../img/favicon_io/apple-touch-icon.png"
-    />
+    <!-- Favicon: black mark by default, swapped for the white one in dark mode -->
+    <link rel="icon" href="../img/favicon-black/favicon.ico" sizes="any" />
     <link
       rel="icon"
       type="image/png"
       sizes="32x32"
-      href="../img/favicon_io/favicon-32x32.png"
+      href="../img/favicon-black/favicon-32x32.png"
     />
     <link
       rel="icon"
       type="image/png"
       sizes="16x16"
-      href="../img/favicon_io/favicon-16x16.png"
+      href="../img/favicon-black/favicon-16x16.png"
     />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="../img/favicon-black/apple-touch-icon.png"
+    />
+    <script>
+      // Browsers ignore `media` on icon links inconsistently, so swap by hand.
+      (function () {
+        var dark = window.matchMedia("(prefers-color-scheme: dark)");
+        function sync() {
+          var set = dark.matches ? "favicon-white" : "favicon-black";
+          document.querySelectorAll('link[rel~="icon"]').forEach(function (l) {
+            l.href = l.href.replace(/favicon-(black|white)/, set);
+          });
+        }
+        dark.addEventListener("change", sync);
+        sync();
+      })();
+    </script>
 
     <style>
       * {
